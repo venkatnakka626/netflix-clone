@@ -19,7 +19,7 @@ const Cards = ({title}) => {
         {
         img:card1,
         name:"kung fu panda",
-        changed:100
+        changed:105
 
     },
        {
