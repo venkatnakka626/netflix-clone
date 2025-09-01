@@ -24,7 +24,7 @@ const Cards = ({title}) => {
        {
         img:card2,
         name:"kung fu panda",
-        number:1
+        number:105
 
     },
        {
