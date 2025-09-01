@@ -37,6 +37,8 @@ const App = () => {
    <>
    
    <RouterProvider router={router}/>
+
+   <h1>hi brooo</h1>
    
    
    </>
