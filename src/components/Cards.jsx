@@ -18,7 +18,8 @@ const Cards = ({title}) => {
     const movies=[
         {
         img:card1,
-        name:"kung fu panda"
+        name:"kung fu panda",
+        changed:100
 
     },
        {
