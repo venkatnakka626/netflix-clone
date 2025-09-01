@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+body{
+  @apply bg-gray-950 text-white;
+}
+
+/* .bar
+{
+  @apply flex justify-around 
+          mt-6
+} */
+
+.btn
+{
+ background-color:#6d6d6eb3 ;
+}
+@layer utilities {
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+  .scrollbar-hide {
+    -ms-overflow-style: none; /* IE and Edge */
+    scrollbar-width: none; /* Firefox */
+  }
+}
+.spin {
+
+  @apply  animate-bounce  hover:animate-ping
+  
+}
